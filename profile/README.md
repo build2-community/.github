@@ -11,4 +11,4 @@ Some `build2`-related projects are hosted by their authors elsewhere:
 
 * [codeberg.org/wreedb/tree-sitter-build2](https://codeberg.org/wreedb/tree-sitter-build2) – Tree-sitter grammar for `build2`
 
-* [github.com/kaden126/bux2](https://github.com/kaden126/bux2) – A refreshingly simple `build2` ux.
+* [github.com/kaden126/bux2](https://github.com/kaden126/bux2) – A refreshingly simple `build2` ux
